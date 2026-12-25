@@ -17,6 +17,11 @@ function talha(el, i) {
 document.querySelector(document.documentElement.classList.contains('android') ? '.botoes .apk' : '.botoes .win').classList.add('principal') // o do aparelho de quem abriu fica aceso
 document.querySelectorAll('[data-bloco]').forEach(talha)
 
+// ---------- depois do clique: o unico passo que costuma travar quem instala
+const DICA = { win: 'O Windows avisou? Clique em "Mais informações" e em "Executar assim mesmo".', apk: 'O celular pediu permissão? Deixe o navegador instalar apps e abra o arquivo de novo.' }, dica = document.querySelector('.dica')
+for (const a of document.querySelectorAll('[data-dica]')) a.addEventListener('click', () => { dica.textContent = DICA[a.dataset.dica]; dica.classList.add('vem') })
+if (document.documentElement.classList.contains('iphone')) { dica.textContent = 'Ainda não tem versão para iPhone.'; dica.classList.add('vem') }
+
 // ---------- versao e tamanho, lidos da ultima release; se nao der, fica o v0.2.0 do HTML
 try {
   const r = await fetch('https://api.github.com/repos/Nathan-Kennedy/rotway/releases/latest'); if (!r.ok) throw r.status
