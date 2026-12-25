@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotway | baixe para Windows e Android</title>
+<meta name="description" content="Corra por três fases cheias de zumbis, soque quem estiver no caminho e descanse no motoclube. Prévia gratuita para Windows e Android.">
+<meta property="og:title" content="Rotway">
+<meta property="og:description" content="Corrida com zumbis e pancada. Prévia gratuita para Windows e Android.">
+<meta property="og:image" content="https://nathan-kennedy.github.io/rotway/img/og.jpg">
+<meta property="og:url" content="https://nathan-kennedy.github.io/rotway/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#131a45">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" href="img/lilita.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add(/Android/i.test(navigator.userAgent) ? 'android' : /iPhone|iPad/i.test(navigator.userAgent) ? 'iphone' : 'pc')</script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+
+<header class="inicio">
+  <div class="tumba">
+    <h1><img src="img/logo.webp" width="1000" height="378" alt="Rotway"></h1>
+    <p class="frase">Corra, soque zumbis e chegue inteiro ao portão.</p>
+    <div class="botoes">
+      <a class="botao win" data-bloco="botao" href="https://github.com/Nathan-Kennedy/rotway/releases/latest/download/Rotway-Setup-x64.exe"><b>Baixar para Windows</b><small data-info="exe">v0.1.0</small></a>
+      <a class="botao apk" data-bloco="botao" href="https://github.com/Nathan-Kennedy/rotway/releases/latest/download/Rotway-android.apk"><b>Baixar para Android</b><small data-info="apk">v0.1.0</small></a>
+    </div>
+    <p class="previa">Prévia gratuita. O jogo ainda está sendo feito.</p>
+    <p class="so-iphone">Ainda não tem versão para iPhone.</p>
+  </div>
+</header>
+
+<main>
+<section class="fases">
+  <h2 class="placa ouro" data-bloco="ouro">Três fases prontas</h2>
+  <div class="grade">
+    <figure class="f1"><img src="img/cemiterio.webp" width="1280" height="720" alt="Juca correndo dentro de uma vala do cemitério, com um zumbi cozinheiro na frente" loading="lazy"><figcaption><span class="placa" data-bloco="placa">Cemitério</span><p>Passe por cima dos túmulos ou por dentro das valas.</p></figcaption></figure>
+    <figure class="f2"><img src="img/cidade.webp" width="1280" height="720" alt="Juca correndo por uma avenida com carros batidos e letreiros de neon" loading="lazy"><figcaption><span class="placa" data-bloco="placa">Cidade</span><p>Corra pela avenida, pelos telhados e em cima do metrô.</p></figcaption></figure>
+    <figure class="f3"><img src="img/oeste.webp" width="1280" height="720" alt="Juca mirando o revólver em um zumbi caubói na rua do velho oeste" loading="lazy"><figcaption><span class="placa" data-bloco="placa">Velho oeste</span><p>Aqui a corrida é com o revólver na mão.</p></figcaption></figure>
+  </div>
+</section>
+
+<section class="clube">
+  <img src="img/motoclube.webp" width="1280" height="720" alt="Salão do motoclube com o balcão, a mesa de sinuca e a roda de sorteio" loading="lazy">
+  <div class="clube-texto">
+    <h2 class="placa roxa" data-bloco="roxa">Motoclube</h2>
+    <p>Entre uma corrida e outra, você volta para cá. Converse com o pessoal, jogue sinuca e gaste suas fichas na roda.</p>
+  </div>
+</section>
+
+<section class="mapa">
+  <img src="img/mapa.webp" width="1280" height="720" alt="Mapa do jogo com cemitério, cidade, velho oeste e motoclube" loading="lazy">
+  <div>
+    <h2 class="placa ouro" data-bloco="ouro">Monte a van</h2>
+    <p>As peças estão na cidade e no velho oeste. No mapa você escolhe para onde ir.</p>
+  </div>
+</section>
+
+<section class="controles">
+  <div class="painel c-pc" data-bloco="papel">
+    <h2>No computador</h2>
+    <dl>
+      <dt><kbd>A</kbd><kbd>D</kbd></dt><dd>troca de pista</dd>
+      <dt><kbd>W</kbd></dt><dd>pula</dd>
+      <dt><kbd>S</kbd></dt><dd>abaixa</dd>
+      <dt><kbd class="l">CLIQUE</kbd></dt><dd>soca</dd>
+      <dt><kbd class="l">BOTÃO DIREITO</kbd></dt><dd>segure para mirar o revólver</dd>
+      <dt><kbd>E</kbd></dt><dd>conversa e usa, no motoclube</dd>
+      <dt><kbd class="v">ESC</kbd></dt><dd>pausa</dd>
+    </dl>
+  </div>
+  <div class="painel c-cel" data-bloco="papel">
+    <h2>No celular</h2>
+    <dl>
+      <dt><kbd>◀</kbd><kbd>▶</kbd></dt><dd>deslize para trocar de pista</dd>
+      <dt><kbd>▲</kbd></dt><dd>deslize para pular</dd>
+      <dt><kbd>▼</kbd></dt><dd>deslize para abaixar</dd>
+      <dt><kbd class="l">TOQUE</kbd></dt><dd>soca ou atira</dd>
+      <dt><kbd class="l">LADO ESQUERDO</kbd></dt><dd>anda no motoclube</dd>
+      <dt><kbd class="l">LADO DIREITO</kbd></dt><dd>gira a câmera</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="baixar" id="baixar">
+  <h2 class="placa ouro" data-bloco="ouro">Como instalar</h2>
+  <div class="passos">
+    <div class="p-win">
+      <a class="botao" data-bloco="botao" href="https://github.com/Nathan-Kennedy/rotway/releases/latest/download/Rotway-Setup-x64.exe"><b>Baixar para Windows</b><small data-info="exe">v0.1.0</small></a>
+      <ol>
+        <li>Abra o arquivo que você baixou.</li>
+        <li>Se o Windows mostrar um aviso azul, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. O aviso aparece porque o jogo ainda não tem assinatura digital.</li>
+        <li>Abra o Rotway pelo menu Iniciar.</li>
+      </ol>
+    </div>
+    <div class="p-apk">
+      <a class="botao" data-bloco="botao" href="https://github.com/Nathan-Kennedy/rotway/releases/latest/download/Rotway-android.apk"><b>Baixar para Android</b><small data-info="apk">v0.1.0</small></a>
+      <ol>
+        <li>Toque no arquivo quando o download terminar.</li>
+        <li>O Android vai pedir permissão para <strong>instalar apps deste navegador</strong>. Permita e volte.</li>
+        <li>Toque em <strong>Instalar</strong> e depois em <strong>Abrir</strong>.</li>
+      </ol>
+    </div>
+  </div>
+  <p class="todas"><a href="https://github.com/Nathan-Kennedy/rotway/releases">Ver todas as versões</a></p>
+</section>
+</main>
+
+<footer>
+  <div class="aviso">
+    <h2>Aviso de fotossensibilidade</h2>
+    <p>O jogo tem violência de desenho animado, clarões e luzes piscando. Se você tem histórico de epilepsia, fale com um médico antes de jogar. Pare na hora se sentir tontura, visão alterada ou espasmos.</p>
+  </div>
+  <img class="peixe" src="img/peixe.svg" alt="Peixe Productions" width="230" height="69" loading="lazy">
+  <p>Rotway © 2026</p>
+</footer>
+</body>
+</html>

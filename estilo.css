@@ -1,0 +1,95 @@
+@font-face{font-family:Lilita;src:url(img/lilita.woff2) format("woff2");font-display:swap}
+:root{--tinta:#1a0c10;--papel:#f3e3bd;--ouro:#f0a838;--verm:#cf3420;--noite:#141a42;--chao:#2b2038}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite);color:var(--papel);font:1.15rem/1.45 "Trebuchet MS","Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+h1,h2,p,dl,dd,figure,ol{margin:0;padding:0}
+img{display:block;max-width:100%;height:auto}
+a{color:#ffd35a}
+a:focus-visible{outline:4px solid #ffd860;outline-offset:6px}
+/* o canvas do bloco fica atras do texto; sem script sobra a cor lisa */
+[data-bloco]{position:relative;isolation:isolate}
+[data-bloco]>canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:-1;image-rendering:pixelated;pointer-events:none;max-width:none}
+.placa{display:inline-block;font:400 1.5rem/1 Lilita,Impact,sans-serif;color:#fff1c8;padding:.5em .85em .55em;background:var(--verm);-webkit-text-stroke:.24em var(--tinta);paint-order:stroke fill;text-wrap:balance}
+.placa.ouro{background:#e0922a;font-size:clamp(1.9rem,4vw,3rem)}
+.placa.roxa{background:#6a3aa0;font-size:clamp(1.9rem,4vw,3rem)}
+.pronto,.pronto.placa,.pronto.botao,.pronto.painel{background:none}
+.botao{display:block;text-align:center;text-decoration:none;background:var(--papel);color:#2a1410;padding:.8rem 1.6rem .85rem;font-family:Lilita,Impact,sans-serif;transition:transform .12s}
+.botao b{display:block;font-weight:400;font-size:clamp(1.3rem,1.9vw,1.75rem);line-height:1.1}
+.botao small{display:block;font-size:.95rem;opacity:.75;margin-top:.15rem}
+.botao:hover,.botao:focus-visible{transform:scale(1.04) rotate(-.6deg);color:#fff1c8}
+.botao.principal{color:#fff1c8}
+.botao.principal:not(.pronto){background:var(--verm)}
+.botao:active{transform:scale(.97)}
+
+.inicio{min-height:min(100svh,56.25vw);background:#1a2152 url(img/inicio.webp) 0 100%/cover;image-rendering:pixelated;display:flex}
+.tumba{width:min(38vw,620px);margin-left:7.6vw;padding:0 0 3rem;display:flex;flex-direction:column;align-items:center;text-align:center}
+.tumba h1 img{width:min(34vw,560px);transform-origin:50% 0;animation:balanca 7s ease-in-out infinite}
+@keyframes balanca{0%,100%{transform:rotate(-.7deg)}50%{transform:rotate(.7deg)}}
+.frase{font:400 clamp(1.15rem,1.7vw,1.6rem)/1.2 Lilita,Impact,sans-serif;color:#fff1c8;-webkit-text-stroke:.24em var(--tinta);paint-order:stroke fill;margin:1.1rem 0 clamp(1.5rem,3.6vw,4rem);max-width:20em;text-wrap:balance}
+.botoes{display:flex;flex-direction:column;gap:1.3rem;width:min(26vw,370px);min-width:280px}
+.android .botoes .apk{order:-1}
+.previa,.so-iphone{font-size:1rem;margin-top:1.3rem;color:#fff1c8;text-shadow:0 2px 0 var(--tinta),0 0 6px var(--tinta)}
+.so-iphone{display:none;margin-top:.3rem}.iphone .so-iphone{display:block}
+
+section,header,footer{overflow:hidden;overflow:clip}
+section{padding:clamp(3.5rem,7vw,6.5rem) clamp(1.1rem,5vw,5rem)}
+.fases{background:linear-gradient(174deg,#46305a 0,#46305a 5rem,var(--chao) 5.05rem);text-align:center}
+.grade{display:grid;grid-template-columns:1.62fr 1fr;grid-template-rows:auto auto;gap:3.4rem 2.2rem;max-width:1320px;margin:3.4rem auto 0;text-align:left}
+.f1{grid-row:1/3;display:flex;flex-direction:column}
+figure img{width:100%;object-fit:cover;clip-path:polygon(1.4rem 0,48% .3rem,calc(100% - 1.1rem) 0,100% 1.2rem,calc(100% - .3rem) calc(100% - 1.5rem),calc(100% - 1.6rem) 100%,55% calc(100% - .3rem),1rem 100%,0 calc(100% - 1rem),.3rem 1.2rem)}
+.f1 img{flex:1;min-height:0}
+figure:hover .placa{transform:rotate(-2deg) scale(1.05)}
+figcaption{margin-top:-1.7rem;padding-left:1.4rem;position:relative}
+figcaption .placa{transition:transform .15s}.f1 .placa{font-size:2.1rem}
+figcaption p{margin-top:.8rem}
+
+.clube{padding:0;position:relative;background:#1c0f0c}
+.clube>img{width:100%;height:min(52vw,760px);object-fit:cover;object-position:50% 30%}
+.clube-texto{position:absolute;right:clamp(1.1rem,6vw,6rem);bottom:clamp(1.4rem,4vw,3.6rem);width:min(25rem,42vw);text-align:center}
+.clube-texto p{background:var(--tinta);color:var(--papel);padding:1.6rem 1.3rem 1.1rem;margin-top:-.8rem;clip-path:polygon(.9rem 0,calc(100% - .7rem) .1rem,100% .9rem,calc(100% - .2rem) calc(100% - .8rem),calc(100% - 1rem) 100%,.7rem calc(100% - .1rem),0 calc(100% - .9rem),.2rem .8rem)}
+
+.mapa{background:linear-gradient(176deg,#1c0f0c 0,#1c0f0c 2.5rem,#3f5a34 2.55rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.mapa>div{text-align:center;justify-self:end;max-width:24rem;order:-1}.mapa p{margin-top:1.3rem;color:#fff6dc}
+.mapa img{width:100%;max-width:900px;clip-path:polygon(1.4rem 0,48% .3rem,calc(100% - 1.1rem) 0,100% 1.2rem,calc(100% - .3rem) calc(100% - 1.5rem),calc(100% - 1.6rem) 100%,55% calc(100% - .3rem),1rem 100%,0 calc(100% - 1rem),.3rem 1.2rem)}
+
+.controles{background:linear-gradient(177deg,#3f5a34 0,#3f5a34 2.5rem,#6b4027 2.55rem);display:grid;grid-template-columns:repeat(2,minmax(0,34rem));justify-content:center;gap:2.4rem}
+.painel{background:var(--papel);color:#2a1410;padding:2.2rem clamp(1.4rem,3vw,2.6rem) 2.5rem}
+.painel h2{font:400 1.9rem/1 Lilita,Impact,sans-serif;margin-bottom:1.3rem;color:#a8281a}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.85rem 1.1rem;align-items:center}
+dt{display:flex;gap:.4rem}
+kbd{font:400 1.05rem/1 Lilita,Impact,"Segoe UI Symbol",sans-serif;min-width:2.3rem;text-align:center;padding:.6rem .6rem .65rem;background:linear-gradient(172deg,#ffe48c 0,#ffd860 48%,#f4bd3a 49%);color:#2a1410;border:3px solid var(--tinta);box-shadow:0 5px 0 #8a5a12,0 8px 0 var(--tinta);margin-bottom:8px;clip-path:none;border-radius:5px;white-space:nowrap}
+kbd.v{background:linear-gradient(172deg,#ee5a3e 0,#e04a30 48%,#c23420 49%);color:#fff1c8;box-shadow:0 5px 0 #6a1410,0 8px 0 var(--tinta)}
+kbd.l{font-size:.92rem}
+
+.baixar{background:linear-gradient(175deg,#6b4027 0,#6b4027 3rem,#1b2254 3.05rem);text-align:center}
+.passos{display:grid;grid-template-columns:repeat(2,minmax(0,30rem));justify-content:center;gap:3rem clamp(2rem,6vw,6rem);margin-top:3rem;text-align:left}
+.android .p-apk{order:-1}
+.passos .botao{max-width:24rem;margin:0 auto}
+ol{list-style:none;counter-reset:n;margin-top:1.9rem}
+li{counter-increment:n;position:relative;padding-left:3.1rem;margin-bottom:1.2rem}
+li::before{content:counter(n);position:absolute;left:0;top:-.1rem;width:2.2rem;height:2.2rem;display:grid;place-items:center;font:400 1.2rem/1 Lilita,Impact,sans-serif;color:#2a1410;background:linear-gradient(160deg,#ffe48c 0,#ffd860 50%,#f0a838 51%);clip-path:polygon(28% 0,75% 4%,100% 30%,94% 76%,68% 100%,24% 95%,0 66%,5% 24%)}
+strong{color:#ffd860}
+.todas{margin-top:1.6rem}
+
+footer{background:#0d0a12;text-align:center;padding:3.5rem 1.2rem 3rem;color:#c9bca0}
+.aviso{max-width:44rem;margin:0 auto 3rem;font-size:1.02rem}
+.aviso h2{font:400 1.25rem/1.2 Lilita,Impact,sans-serif;color:var(--papel);margin-bottom:.6rem}
+.peixe{margin:0 auto 1.2rem}footer>p{font-size:.95rem}
+
+@media (max-width:820px){
+  .inicio{min-height:100svh;background:#1a2152 url(img/inicio_pe.webp) 50% 100%/cover}
+  .tumba{width:100%;margin:0;padding:0 1.1rem 2rem}
+  .tumba h1 img{width:min(86vw,440px)}
+  .frase{margin:1.2rem 0 auto;font-size:1.4rem}
+  .botoes{width:min(100%,360px);margin-top:3rem}
+  .grade{grid-template-columns:1fr;gap:2.6rem}.f1{grid-row:auto}.f1 img{flex:none}
+  .clube>img{height:auto;aspect-ratio:4/3}
+  .clube-texto{position:relative;inset:auto;width:auto;margin:-1.8rem 1.1rem 0;padding-bottom:3rem}
+  .clube-texto p{background:none;padding:1.9rem 0 0}
+  .mapa{grid-template-columns:1fr}.mapa>div{justify-self:center}
+  .controles,.passos{grid-template-columns:minmax(0,1fr)}
+  .android .c-cel,.iphone .c-cel{order:-1}
+}
+@media (max-width:420px){dl{gap:.8rem .8rem}kbd.l{font-size:.8rem}.painel{padding-inline:1.3rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
