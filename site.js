@@ -22,7 +22,7 @@ const DICA = { win: 'O Windows avisou? Clique em "Mais informações" e em "Exec
 for (const a of document.querySelectorAll('[data-dica]')) a.addEventListener('click', () => { dica.textContent = DICA[a.dataset.dica]; dica.classList.add('vem') })
 if (document.documentElement.classList.contains('iphone')) { dica.textContent = 'Ainda não tem versão para iPhone.'; dica.classList.add('vem') }
 
-// ---------- versao e tamanho, lidos da ultima release; se nao der, fica o v0.2.0 do HTML
+// ---------- versao e tamanho, lidos da ultima release; se nao der, fica o v0.2.1 do HTML
 try {
   const r = await fetch('https://api.github.com/repos/Nathan-Kennedy/rotway/releases/latest'); if (!r.ok) throw r.status
   const d = await r.json(), acha = { exe: 'Rotway-Setup-x64.exe', apk: 'Rotway-android.apk' }
