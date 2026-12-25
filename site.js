@@ -17,7 +17,7 @@ function talha(el, i) {
 document.querySelector(document.documentElement.classList.contains('android') ? '.botoes .apk' : '.botoes .win').classList.add('principal') // o do aparelho de quem abriu fica aceso
 document.querySelectorAll('[data-bloco]').forEach(talha)
 
-// ---------- versao e tamanho, lidos da ultima release; se nao der, fica o v0.1.0 do HTML
+// ---------- versao e tamanho, lidos da ultima release; se nao der, fica o v0.2.0 do HTML
 try {
   const r = await fetch('https://api.github.com/repos/Nathan-Kennedy/rotway/releases/latest'); if (!r.ok) throw r.status
   const d = await r.json(), acha = { exe: 'Rotway-Setup-x64.exe', apk: 'Rotway-android.apk' }
